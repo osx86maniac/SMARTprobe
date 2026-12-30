@@ -1,0 +1,9 @@
+smartprobe
+build-tests*
+dist/
+.DS_Store
+# Saved reports hold drive serial numbers.
+smartprobe-*/
+bridgeprobe-*/
+*.bin
+health.txt
